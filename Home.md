@@ -1,0 +1,1 @@
+Welcome to the Android-Market-API-for-PHP wiki!
