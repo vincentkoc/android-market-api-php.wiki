@@ -6,7 +6,7 @@ PHP implementation of [the java Android Market API] http://code.google.com/p/and
 
 * [[How to get Device ID]]
 
-* About [[Protocol Buffers]]
+* About [[ProtocolBuffers]]
 
 Using the API for something? [Tell us!] (http://groups.google.com/group/android-market-api-php)
 
