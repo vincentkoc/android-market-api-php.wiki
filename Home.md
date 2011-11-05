@@ -1,4 +1,4 @@
-PHP implementation of [the java Android Market API] http://code.google.com/p/android-market-api/)
+PHP implementation of [the java Android Market API](http://code.google.com/p/android-market-api/)
 
 * [[How to search for apps]]
 * [[How to get app comments]]
