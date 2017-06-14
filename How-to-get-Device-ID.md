@@ -5,7 +5,7 @@ The Market API requires a correct device ID. This page is meant to serve as a gu
 
 ## On your device
 ### IMEI/MEID/ESN
-According to [this] (http://developer.android.com/reference/android/telephony/TelephonyManager.html#getDeviceId%28%29) your device ID is "the IMEI for GSM and the MEID or ESN for CDMA phones"
+According to [this](http://developer.android.com/reference/android/telephony/TelephonyManager.html#getDeviceId%28%29) your device ID is "the IMEI for GSM and the MEID or ESN for CDMA phones"
 
 Worked partially for me, allowing me to browse the market but shows no Froyo apps.
 
